@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+flask
+pyngrok
+requests
+sentence-transformers
+joblib
